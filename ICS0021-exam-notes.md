@@ -2,6 +2,8 @@
 
 [[_TOC_]]
 
+ssh -J nikolo@10.13.76.67 nikolo@192.168.42.95
+
 ---
 
 ## Quick index — task wording → Ctrl+F keyword
